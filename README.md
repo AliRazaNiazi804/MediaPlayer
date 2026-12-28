@@ -2,6 +2,12 @@
 
 A Java 17 / JavaFX project repository containing media-player UI and controller code, along with account-related views and SQLite database utility code.
 
+## UI / UX preview
+
+![Media Player UI preview](assets/media-player-ui-preview.svg)
+
+*Conceptual UI preview based on the available JavaFX controller controls. This is not a screenshot of a running application.*
+
 ## Application structure
 
 ![JavaFX Media Player architecture](assets/media-player-architecture.svg)
@@ -23,7 +29,8 @@ A Java 17 / JavaFX project repository containing media-player UI and controller 
 - `SignupView.fxml` — signup interface layout.
 - `DatabaseUtil.java` — database utility code.
 - `pom.xml` — Maven dependencies and JavaFX plugin configuration.
-- `assets/media-player-architecture.svg` — project architecture diagram.
+- `assets/media-player-architecture.svg` — architecture diagram.
+- `assets/media-player-ui-preview.svg` — conceptual UI preview.
 
 ## Build configuration
 
