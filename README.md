@@ -2,6 +2,20 @@
 
 A Java 17 / JavaFX project repository containing media-player UI and controller code, along with account-related views and SQLite database utility code.
 
+## Application structure
+
+```mermaid
+flowchart TD
+    A["JavaFX user interface (FXML)"] --> B["Controllers"]
+    B --> C["Media player components"]
+    B --> D["Login and signup views"]
+    D --> E["Database utility"]
+    E --> F["SQLite database"]
+    C --> G["JavaFX Media"]
+```
+
+The diagram represents the repository's visible components and intended relationships; it is not a verified runtime trace.
+
 ## Technology
 
 - Java 17
