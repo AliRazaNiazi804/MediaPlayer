@@ -4,17 +4,9 @@ A Java 17 / JavaFX project repository containing media-player UI and controller 
 
 ## Application structure
 
-```mermaid
-flowchart TD
-    A["JavaFX user interface (FXML)"] --> B["Controllers"]
-    B --> C["Media player components"]
-    B --> D["Login and signup views"]
-    D --> E["Database utility"]
-    E --> F["SQLite database"]
-    C --> G["JavaFX Media"]
-```
+![JavaFX Media Player architecture](assets/media-player-architecture.svg)
 
-The diagram represents the repository's visible components and intended relationships; it is not a verified runtime trace.
+*High-level repository overview based on the files currently present. It illustrates intended component relationships, not a verified runtime trace.*
 
 ## Technology
 
@@ -31,6 +23,7 @@ The diagram represents the repository's visible components and intended relation
 - `SignupView.fxml` — signup interface layout.
 - `DatabaseUtil.java` — database utility code.
 - `pom.xml` — Maven dependencies and JavaFX plugin configuration.
+- `assets/media-player-architecture.svg` — project architecture diagram.
 
 ## Build configuration
 
