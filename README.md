@@ -1,82 +1,43 @@
-# 🎵 JavaFX Media Player
+# JavaFX Media Player Project
 
-A desktop media player application developed using **JavaFX**. The application allows users to open and play audio/video files with an intuitive graphical user interface and essential playback controls.
+A Java 17 / JavaFX project repository containing media-player UI and controller code, along with account-related views and SQLite database utility code.
 
-## 📖 Project Overview
+## Technology
 
-The JavaFX Media Player is designed to demonstrate the use of JavaFX multimedia components. It provides a simple and interactive environment for playing media files while showcasing JavaFX features such as Media, MediaPlayer, MediaView, event handling, and UI controls.
+- Java 17
+- JavaFX Controls, FXML and Media
+- SQLite JDBC
+- Maven
 
-## ✨ Features
+## Repository contents
 
-- Open and play audio/video files
-- Play, Pause, and Stop controls
-- Fast Forward and Rewind functionality
-- Volume adjustment slider
-- Progress bar/seek functionality
-- Responsive JavaFX user interface
-- Support for common media formats
+- `Media.java` — media-related model code.
+- `MediaPlayerController.java` — media-player controller.
+- `LoginController.java` — login controller.
+- `SignupView.fxml` — signup interface layout.
+- `DatabaseUtil.java` — database utility code.
+- `pom.xml` — Maven dependencies and JavaFX plugin configuration.
 
-## 🛠 Technologies Used
+## Build configuration
 
-- Java
-- JavaFX
-- FXML (optional)
-- Scene Builder (optional)
+The Maven configuration declares JavaFX 17 and SQLite JDBC. It also declares the JavaFX entry point as `com.mediaplayer.Main`.
 
+**Important:** A matching `Main.java` / `com.mediaplayer.Main` entry-point file is not present in the repository root listing at the time this README was updated. The project may therefore need its missing application bootstrap class and package/folder structure before it can be launched successfully.
 
-## 🚀 Getting Started
+## Build
 
-### Prerequisites
+Install JDK 17 and Maven, then run:
 
-- JDK 17 or later
-- JavaFX SDK
-- IntelliJ IDEA, Eclipse, or NetBeans
+```bash
+mvn clean package
+```
 
-### Installation
+To launch through the configured JavaFX Maven plugin after the entry point is available:
 
-1. Download or clone the project.
-2. Open the project in your preferred IDE.
-3. Configure JavaFX SDK in the project settings.
-4. Run `Main.java`.
+```bash
+mvn javafx:run
+```
 
-## 🎮 Usage
+## Status
 
-1. Launch the application.
-2. Click **Open File** to select a media file.
-3. Use the playback controls:
-   - ▶ Play
-   - ⏸ Pause
-   - ⏹ Stop
-   - ⏩ Forward
-   - ⏪ Rewind
-4. Adjust volume using the slider.
-5. Enjoy media playback.
-
-## 🎯 Learning Outcomes
-
-This project demonstrates:
-
-- JavaFX GUI development
-- Media and MediaPlayer classes
-- Event-driven programming
-- File handling in Java
-- User interface design principles
-
-## 🔧 Future Enhancements
-
-- Playlist support
-- Full-screen video mode
-- Playback speed control
-- Dark theme
-- Recent files history
-- Keyboard shortcuts
-
-## 👨‍💻 Developer
-
-**Ali Raza Khan**
-
-BS Software Engineering
-
-## 📄 License
-
-This project is created for academic and educational purposes.
+This README documents the files currently visible in the repository. Build and runtime behaviour have not been independently verified.
